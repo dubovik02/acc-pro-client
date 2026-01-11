@@ -1,0 +1,125 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.brief {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-image: url('../../../public/brief-cover.jpg');
+  background-size: cover;
+}
+
+.brief::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  min-width: 100%;
+  min-height: 100%;
+  background: rgb(0 0 0 / 80%);
+  opacity: 0.8;
+  content: ' ';
+}
+
+.briefTitle {
+  z-index: 1;
+  margin: 0 0 0.5em;
+  color: var(--text-color-light);
+  font-weight: var(--text-weight-bold);
+  font-size: var(--text-very-big-size);
+}
+
+.briefSubTitle {
+  z-index: 1;
+  margin: 0 0 1.5em;
+  color: var(--text-color-light);
+  font-weight: var(--text-weight-normal);
+  font-size: var(--text-big-size);
+}
+
+.serachContainer {
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.tagsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  max-width: 50%;
+  margin-bottom: 1em;
+  padding: 1em 1em 1em 0;
+
+  /* overflow: hidden; */
+}
+
+.infoContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  padding: 3em;
+}
+
+.infoTitle {
+  z-index: 1;
+  margin: 0 auto 2em;
+  color: var(--text-color-dark);
+  font-weight: var(--text-weight-bold);
+  font-size: var(--text-very-big-size);
+}
+
+.cardsContainer {
+  display: flex;
+  gap: 16px;
+}
+
+.pictureTextContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+}
+
+.textContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+}
+
+.picture {
+  height: auto;
+  margin-right: 3em;
+  padding: 0.7em;
+  background-color: var(--firm-color);
+  border-radius: 1em;
+}
+
+.pictureLarge {
+  max-width: 50%;
+  height: auto;
+  margin-right: 3em;
+  padding: 0.7em;
+  background-color: var(--firm-color);
+  border-radius: 1em;
+}
+
+.text {
+  margin: 0;
+  margin-bottom: 1em;
+  font-size: var(--text-medium-size);
+}
+
+.themeBlack {
+  color: var(--light-color);
+  background-color: var(--dark-color);
+}

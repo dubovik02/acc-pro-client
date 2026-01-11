@@ -1,5 +1,28 @@
 body {
   margin: 0;
+  font-family: 'Cambria', 'Arial', sans-serif;
+}
+
+:root {
+  /* colors */
+  --firm-color: rgb(101 121 155);
+  --light-color: white;
+  --dark-color: black;
+  --active-color: rgb(57 95 160);
+
+  /* fonts */
+  --text-extra-big-size: 3.5em;
+  --text-very-big-size: 2.5em;
+  --text-big-size: 2em;
+  --text-medium-size: 1.5em;
+  --text-standart-size: 1.2em;
+  --text-small-size: 1em;
+  --text-weight-bold: bold;
+  --text-weight-normal: normal;
+  --text-weight-lighter: lighter;
+  --text-color-light: white;
+  --text-color-dark: black;
+  --text-color-inactive: rgb(101 121 155 / 80%);
 }
 
 /* Fix for scrollbar */

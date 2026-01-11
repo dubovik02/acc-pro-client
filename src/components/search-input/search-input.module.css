@@ -1,0 +1,15 @@
+.searchContainer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.searchInput {
+  width: 50vw;
+  padding: 0.5em;
+  font-weight: var(--text-weight-normal);
+  font-size: 100%;
+  line-height: 1.15;
+  border: solid 3px var(--firm-color);
+  border-radius: 0.4em;
+}

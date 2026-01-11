@@ -1,0 +1,17 @@
+.tag {
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 0.6em;
+  color: var(--light-color);
+  font-weight: var(--text-weight-normal);
+  font-size: var(--text-small-size);
+  text-decoration: none;
+  background-color: var(--firm-color);
+  border-radius: 1em;
+  cursor: pointer;
+}
+
+.tag:hover {
+  background-color: var(--active-color);
+}
