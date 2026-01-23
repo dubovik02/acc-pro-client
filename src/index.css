@@ -23,6 +23,9 @@ body {
   --text-color-light: white;
   --text-color-dark: black;
   --text-color-inactive: rgb(101 121 155 / 80%);
+
+  /* header height */
+  --header-height: 90px;
 }
 
 /* Fix for scrollbar */

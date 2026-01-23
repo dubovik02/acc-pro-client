@@ -1,0 +1,83 @@
+.search {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.headerContainer {
+  display: flex;
+
+  /* border-bottom: 3px solid var(--firm-color); */
+  align-items: first baseline;
+  margin: 1.5em auto 1em;
+}
+
+.textContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: left;
+  margin-right: 3em;
+}
+
+.text {
+  margin: 0;
+  font-weight: var(--text-weight-normal);
+  font-size: var(--text-standart-size);
+}
+
+.serachInputContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: left;
+}
+
+.searchParamContainer {
+  display: flex;
+  justify-content: left;
+  gap: 5px;
+  margin: 0.5em 0 1em;
+}
+
+.searchPropsText {
+  margin: 0;
+  color: var(--firm-color);
+  font-weight: var(--text-weight-normal);
+  font-size: var(--text-standart-size);
+  cursor: pointer;
+}
+
+.themeActive {
+  color: var(--dark-color);
+  font-weight: var(--text-weight-bold);
+}
+
+.resultContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: left;
+  gap: 1em;
+  margin: 0 auto 0 10em;
+}
+
+.resultTextContainer {
+  display: flex;
+  justify-content: left;
+}
+
+.resultText {
+  font-size: var(--text-standart-size);
+}
+
+.resultTextBold {
+  font-weight: var(--text-weight-bold);
+  font-size: var(--text-standart-size);
+}
+
+.cardsContainer {
+  /* display: flex;
+  flex-direction: column; */
+  display: grid;
+  grid-template-columns: repeat(3, 33%);
+  gap: 2.5em;
+  margin: 1em 0;
+}

@@ -97,6 +97,7 @@
 }
 
 .picture {
+  max-width: 20%;
   height: auto;
   margin-right: 3em;
   padding: 0.7em;

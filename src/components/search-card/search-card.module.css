@@ -1,0 +1,30 @@
+.cardContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: left;
+  gap: 0.2em;
+}
+
+.cardText {
+  font-size: var(--text-standart-size);
+}
+
+.cardLink {
+  color: var(--firm-color);
+  font-weight: var(--tex-weight-bold);
+  font-size: var(--text-standart-size);
+  cursor: pointer;
+}
+
+.icoContainer {
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  gap: 0.2em;
+  margin: 0.4em 0;
+}
+
+.icoText {
+  font-weight: var(--text-weight-bold);
+  font-size: var(--text-small-size);
+}

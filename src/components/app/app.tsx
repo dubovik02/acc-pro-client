@@ -1,6 +1,7 @@
 import { engDict } from '@/languages/eng';
 import { rusDict } from '@/languages/rus';
 import { Brief } from '@/pages/brief/brief';
+import { Search } from '@/pages/search/search';
 import { Properties } from '@/properties/Properties';
 import { RoutePath } from '@/utils/route-config';
 import { useState } from 'react';
@@ -39,6 +40,7 @@ export const App = (): React.JSX.Element => {
           <Routes>
             <Route path={RoutePath.home} element={<Brief />} />
             <Route path={RoutePath.main} element={<Brief />} />
+            <Route path={RoutePath.search} element={<Search />} />
           </Routes>
         </main>
         <AppFooter />
