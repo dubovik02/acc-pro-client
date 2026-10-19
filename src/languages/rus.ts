@@ -154,6 +154,20 @@ export const rusDict: TDictionary = {
     },
   },
 
+  //404 страница
+  notfound: {
+    title: 'Страница или тетрадь с проводками отстутсвует на нашем сайте.',
+    subtitle: 'Воспользуйтесь поиском или вернитесь на главную страницу.',
+    linkCaption: 'На главную',
+  },
+
+  //500 страница
+  internalError: {
+    title: 'Что-то пошло не так. Вероятно наш сайт сбойнул.',
+    subtitle: 'Пока мы ремонтируем - перейдите на главную страницу.',
+    linkCaption: 'На главную',
+  },
+
   // диалоги
   dialogs: {
     searchWordLimit: 'Поисковый запрос должен содержать допустимое число символов',
@@ -187,6 +201,7 @@ export const rusDict: TDictionary = {
     changePassword: 'Сменить пароль',
     forgotPassword: 'Забыли пароль',
     restorePassword: 'Восстановить пароль',
+    repeatPassword: 'Повторите пароль',
 
     name: 'Имя',
     enterName: 'Введите имя',

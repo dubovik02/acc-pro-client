@@ -11,7 +11,8 @@ export type TProperties = {
 
   /*-Языковые настройки*/
   lang: {
-    dict: null | TDictionary;
+    // dict: null | TDictionary;
+    dict: TDictionary;
   };
 
   /*-Настройка подключений-*/

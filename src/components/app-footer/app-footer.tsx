@@ -7,7 +7,7 @@ import hostIco from '../../../public/monitor.png';
 import styles from './app-footer.module.css';
 
 export const AppFooter = (): React.JSX.Element => {
-  const siteText = new Date().getFullYear() + ' ' + Properties.site.name;
+  const siteText = '2024 - ' + new Date().getFullYear() + ' ' + Properties.site.name;
   return (
     <div className={styles.footer}>
       <span className={styles.text}>&copy;{siteText}</span>

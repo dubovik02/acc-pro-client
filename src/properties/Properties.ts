@@ -33,7 +33,7 @@ export const Properties: TProperties = {
       /*-ширина суммовых граф-*/
       numberColWidth: 100,
       /*-Минимальная ширина текстовых граф-*/
-      minTextColWidth: 200,
+      minTextColWidth: 300,
       /*-Ширина граф номеров счетов-*/
       accColWidth: 200,
       /*-Заполнитель для пустых счетов-*/

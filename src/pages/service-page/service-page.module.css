@@ -1,0 +1,45 @@
+.codeErrorPage {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  margin: auto;
+  background: linear-gradient(135deg, rgb(185 230 215) 0%, rgb(175 215 250) 100%);
+}
+
+.buttonContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 50px 0 0;
+}
+
+.applink {
+  min-width: 5em;
+  padding: 0.5em;
+  color: var(--text-color-light);
+  font-size: var(--text-medium-size);
+  text-decoration: none;
+  background-color: var(--firm-color);
+  border: none;
+  border-radius: 0.5em;
+}
+
+.title {
+  margin: 0 0 30px;
+  color: var(--firm-color);
+  font-weight: var(--text-weight-bold);
+  font-size: var(--text-oversize-size);
+  text-align: center;
+}
+
+.subtitle {
+  margin: 10px 0;
+  color: var(--dark-color);
+  font-weight: var(--text-weight-bold);
+  font-size: var(--text-medium-size);
+  text-align: center;
+  text-decoration: none;
+}

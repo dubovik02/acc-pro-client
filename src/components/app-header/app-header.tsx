@@ -1,5 +1,6 @@
 import { Properties } from '@/properties/Properties';
-import { NavLink } from 'react-router-dom';
+import { RoutePath } from '@/utils/route-config';
+import { NavLink, useNavigate } from 'react-router-dom';
 
 import logo from '../../../public/logo.png';
 import loginIco from '../../../public/sign-in.png';
@@ -12,6 +13,8 @@ type TAppHeaderProps = {
 };
 
 export const AppHeader = (props: TAppHeaderProps): React.JSX.Element => {
+  const navigate = useNavigate();
+
   return (
     <header className={styles.header}>
       <nav className={`${styles.menu}`}>
@@ -49,9 +52,12 @@ export const AppHeader = (props: TAppHeaderProps): React.JSX.Element => {
             className={({ isActive }) =>
               isActive ? `${styles.link} ${styles.link_active}` : `${styles.link}`
             }
-            to={'/profile'}
+            to={'/login'}
           >
-            <button className={styles.iconButton}>
+            <button
+              className={styles.iconButton}
+              onClick={() => void navigate(RoutePath.login)}
+            >
               <img className={styles.iconNormal} src={loginIco} alt="login" />
               <span className={styles.iconnText}>
                 {Properties.lang.dict?.header.login}

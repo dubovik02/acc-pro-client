@@ -1,0 +1,14 @@
+.container {
+  display: flex;
+  justify-content: left;
+  max-width: 25vw;
+}
+
+.icon {
+  width: 64px;
+  height: 64px;
+}
+
+.message {
+  font-size: var(--font-size-medium);
+}

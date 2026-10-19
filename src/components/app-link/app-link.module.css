@@ -1,0 +1,6 @@
+.text {
+  color: var(--firm-color);
+  font-size: var(--font-medium-size);
+  text-decoration: none;
+  cursor: pointer;
+}

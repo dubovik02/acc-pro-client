@@ -13,7 +13,12 @@ export const SearchInput = (): React.JSX.Element => {
         placeholder={Properties.lang.dict?.search.inputSearchObject}
         autoFocus={true}
       />
-      <AppButton caption={Properties.lang.dict?.search.buttonFind ?? ''}></AppButton>
+      <AppButton
+        onClick={() => {
+          alert('Work!');
+        }}
+        caption={Properties.lang.dict?.search.buttonFind ?? ''}
+      ></AppButton>
     </form>
   );
 };

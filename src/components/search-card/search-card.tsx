@@ -1,6 +1,7 @@
 import { Properties } from '@/properties/Properties';
 
 import likeIco from '../../../public/like32.png';
+import viewIco from '../../../public/view64.png';
 
 import styles from './search-card.module.css';
 
@@ -40,9 +41,13 @@ export const SearchCard = (): React.JSX.Element => {
       <span className={styles.cardLink}>
         {Properties.lang.dict?.searchPanel.additional}
       </span>
-      <div>
+      <div className={styles.infoContainer}>
         <div className={styles.icoContainer}>
-          <img src={likeIco} alt="like icon" />
+          <img className={styles.icoImage} src={viewIco} alt="view icon" />
+          <span className={styles.icoText}>{12}</span>
+        </div>
+        <div className={styles.icoContainer}>
+          <img className={styles.icoImage} src={likeIco} alt="like icon" />
           <span className={styles.icoText}>{12}</span>
         </div>
       </div>

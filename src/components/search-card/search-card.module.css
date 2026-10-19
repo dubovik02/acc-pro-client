@@ -16,6 +16,12 @@
   cursor: pointer;
 }
 
+.infoContainer {
+  display: flex;
+  justify-content: left;
+  gap: 1em;
+}
+
 .icoContainer {
   display: flex;
   justify-content: left;
@@ -27,4 +33,9 @@
 .icoText {
   font-weight: var(--text-weight-bold);
   font-size: var(--text-small-size);
+}
+
+.icoImage {
+  width: 32px;
+  height: 32px;
 }

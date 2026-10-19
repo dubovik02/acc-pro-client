@@ -155,6 +155,20 @@ export const engDict: TDictionary = {
     },
   },
 
+  //404 страница
+  notfound: {
+    title: 'The page or notebook with the entries is missing from our website.',
+    subtitle: 'Please use the search page or return to the main page.',
+    linkCaption: 'Go to the main page',
+  },
+
+  //500 страница
+  internalError: {
+    title: 'Something went wrong. Вероятно наш сайт сбойнул.',
+    subtitle: 'While it is recovering - go to the main page.',
+    linkCaption: 'Go to the main page',
+  },
+
   // диалоги
   dialogs: {
     searchWordLimit: 'Search string has to have enough count of symbols',
@@ -188,6 +202,7 @@ export const engDict: TDictionary = {
     changePassword: 'Change password',
     forgotPassword: 'Forgot your password',
     restorePassword: 'Restore password',
+    repeatPassword: 'Repeat password',
 
     name: 'Name',
     enterName: 'Enter name',

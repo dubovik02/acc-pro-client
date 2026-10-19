@@ -136,6 +136,18 @@ export type TDictionary = {
     };
   };
 
+  notfound: {
+    title: string;
+    subtitle: string;
+    linkCaption: string;
+  };
+
+  internalError: {
+    title: string;
+    subtitle: string;
+    linkCaption: string;
+  };
+
   // диалоги
   dialogs: {
     searchWordLimit: string;
@@ -169,6 +181,7 @@ export type TDictionary = {
     changePassword: string;
     forgotPassword: string;
     restorePassword: string;
+    repeatPassword: string;
 
     name: string;
     enterName: string;

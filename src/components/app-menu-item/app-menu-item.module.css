@@ -1,0 +1,23 @@
+.itemContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5em;
+  padding: 0.5em;
+  font-size: var(--text-small-size);
+  border: 1px solid var(--firm-color);
+  border-radius: 1em;
+  cursor: pointer;
+}
+
+.itemContainer:hover {
+  /* background-color: var(--active-color);
+    color: var(--light-color); */
+  font-weight: var(--text-weight-bold);
+  border: 2px solid var(--dark-color);
+}
+
+.itemIco {
+  width: 1.3em;
+  height: 1.3em;
+}

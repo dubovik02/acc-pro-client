@@ -11,6 +11,7 @@ body {
   --active-color: rgb(57 95 160);
 
   /* fonts */
+  --text-oversize-size: 7em;
   --text-extra-big-size: 3.5em;
   --text-very-big-size: 2.5em;
   --text-big-size: 2em;
@@ -23,9 +24,12 @@ body {
   --text-color-light: white;
   --text-color-dark: black;
   --text-color-inactive: rgb(101 121 155 / 80%);
+  --overlay-color: rgb(0 0 0 / 60%);
 
   /* header height */
   --header-height: 90px;
+
+  /* --footer-height: 20px; */
 }
 
 /* Fix for scrollbar */

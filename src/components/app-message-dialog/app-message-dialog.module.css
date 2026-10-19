@@ -1,0 +1,15 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.icon {
+  width: 64px;
+  height: 64px;
+}
+
+.message {
+  font-size: var(--text-standart-size);
+}
